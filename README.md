@@ -17,7 +17,7 @@ Feel free to open an issue or submit a pull request. I'm happy to learn from oth
 
 ## Structure
 
-Solutions are organized by topic or problem name as they appear on the HDLBits site. Each file contains Verilog code for a specific exercise.
+Solutions are organized same as appear on the HDLBits site. Each file contains Verilog code for a specific exercise.
 
 
 ## Disclaimer
